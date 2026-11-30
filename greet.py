@@ -6,8 +6,8 @@ def greet(name: str = "world") -> str:
 
 
 def main() -> None:
-    name = sys.argv[1] if len(sys.argv) > 1 else "world"
-    print(greet(name))
+    name = sys.argv[1].strip() if len(sys.argv) > 1 else ""
+    print(greet(name or "world"))
 
 
 if __name__ == "__main__":
